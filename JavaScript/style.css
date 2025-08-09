@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    margin: 0;
+    padding: 0;
+}
+
+.tablero {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.columna {
+    background: whitesmoke;
+    border-radius: 6px;
+    padding: 12px;
+    min-width: 200px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.tareas {
+    min-height: 40px;
+    flex: 1;
+}
+
+.tarjeta {
+    background: white;
+    margin: 6px 0;
+    padding: 8px;
+    border-radius: 4px;
+    cursor: grab;
+   
+}
+
+.agregar-tarea,
+#agregar-columna {
+    margin-top: 8px;
+    background: blue;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 12px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.agregar-tarea:hover,
+#agregar-columna:hover {
+    background: blue;
+}
+
+.columna.arrastrar-encima {
+    background: white;
+}
